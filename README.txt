@@ -17,3 +17,4 @@ Descarga y descomprime el archivo anterior. Obtendrás bookmarks-tor.html.
 Vaya a Marcadores->Administrar marcadores (CTRL+SHIFT+O o navegue desde el menú superior derecho en el navegador TOR)
 
 Las categorías serán carpetas en el administrador de marcadores. Arrástrelas a la barra de marcadores o a cualquier lugar donde pueda acceder a ellos cómodamente
+https://start.me/p/gGO61M/osint-tools
